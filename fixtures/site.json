@@ -1,0 +1,8 @@
+{
+  "pages": {
+    "/private": { "visibility": "private", "ownerContent": "Owner-only shift notes" },
+    "/public": { "visibility": "public", "content": "Public shift bulletin" },
+    "/owner/broken": { "visibility": "owner", "ownerContent": "Broken destination" }
+  },
+  "links": { "/owner/broken": "/owner/missing" }
+}

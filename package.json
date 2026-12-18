@@ -1,0 +1,20 @@
+{
+  "name": "callout-ai",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@future-agi/omega": "1.4.2"
+  },
+  "scripts": {
+    "test": "node --test",
+    "audit": "node src/cli.js",
+    "test:core": "node --test test/audit.test.js test/recovery.test.js",
+    "smoke": "node shift.mjs --smoke",
+    "demo": "node omega-demo.mjs"
+  }
+}

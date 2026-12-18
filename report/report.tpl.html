@@ -1,0 +1,630 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>CallOut AI | Review an appeal</title>
+<style>
+@font-face{font-family:ReportSerif;src:url(data:font/ttf;base64,__SERIF__) format('truetype');font-display:swap}
+@font-face{font-family:ReportMono;src:url(data:font/ttf;base64,__MONO__) format('truetype');font-display:swap}
+:root{--paper:#f4f8fa;--ink:#102439;--muted:#40566b;--pass:#006254;--flag:#9d213e;--deferred:#52667a;--rule:#b9c8d2;--white:#fff}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink);scroll-behavior:auto}
+body{margin:0;font-family:ReportMono,monospace;font-size:16px;line-height:1.4;min-width:0}
+button,select{font:inherit;color:inherit}
+button{min-width:44px;min-height:44px;padding:.55rem .8rem;border:1px solid var(--ink);border-radius:0;background:transparent;cursor:pointer}
+button:hover{background:#e4edf1}button:active{background:var(--ink);color:var(--white);transform:translateY(1px)}
+:focus-visible{outline:3px solid #9d213e;outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 30px 36px}
+.masthead{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-bottom:17px;border-bottom:1px solid var(--rule)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.025em}
+.brand svg{width:38px;height:38px;flex:none}
+.issue{font-family:ReportMono,monospace;font-size:.83rem;text-align:right;white-space:nowrap}
+.intro{padding:34px 0 30px;max-width:900px}
+h1{font-family:ReportSerif,Georgia,serif;font-size:clamp(2.5rem,6vw,5rem);font-weight:400;line-height:1.04;letter-spacing:-.035em;margin:0 0 17px}
+.proof{position:relative;display:inline-block;white-space:nowrap;padding:0 .12em}
+.proof:after{content:"";position:absolute;inset:-.09em -.13em -.02em;border:2px solid var(--flag);border-radius:50%;transform:rotate(-7deg);pointer-events:none}
+.dek{max-width:760px;color:var(--muted);font-size:1.15rem;margin:0}
+.ledger{background:var(--ink);color:var(--white);padding:24px 26px 22px;margin-bottom:34px}
+.ledger-top{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.ledger h2,.section-title{font-family:ReportSerif,Georgia,serif;font-weight:400;margin:0}
+.ledger h2{font-size:1.65rem}
+.duration{font-family:ReportMono,monospace;font-size:1.12rem;white-space:nowrap}
+.ledger-range{color:#d3e0e7;margin:3px 0 22px;font-size:.94rem}
+.ledger-meta{font-family:ReportMono,monospace;color:#d3e0e7;font-size:.83rem}
+.timeline{display:grid;grid-template-columns:repeat(73,minmax(0,1fr));gap:3px;align-items:end;height:42px;margin:15px 0 13px}
+.mark{min-width:0;position:relative;align-self:end;background:#52667a;height:var(--bar);}
+.mark.pass{background:#006254}.mark.flag{background:#9d213e}.mark.deferred{background:#52667a}
+.mark[aria-current="true"]{outline:2px solid white;outline-offset:2px;z-index:1}
+.timeends{display:flex;justify-content:space-between;font-family:ReportMono,monospace;font-size:.78rem;color:#d3e0e7}
+.legend{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:17px}
+.legend-item{display:flex;align-items:center;gap:8px;font-size:.9rem}
+.swatch{width:13px;height:13px;display:inline-block}
+.swatch.pass{background:var(--pass)}.swatch.flag{background:var(--flag)}.swatch.deferred{background:var(--deferred)}
+.legend strong{font-family:ReportMono,monospace;font-weight:400}
+.inspector{padding:0 0 34px;border-bottom:1px solid var(--rule)}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:17px}
+.section-title{font-size:2rem}
+.case-nav{display:flex;gap:8px}
+.case-nav button{font-size:.9rem;min-height:44px}
+.jump-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:17px}
+.jump-label{font-size:.88rem;color:var(--muted);margin-right:2px}
+.jump-row button{min-height:44px;padding:.45rem .78rem}
+.select-row{display:flex;align-items:center;gap:12px;margin:0 0 20px}
+select{min-width:44px;min-height:44px;max-width:100%;padding:.45rem 2rem .45rem .65rem;border:1px solid var(--ink);border-radius:0;background:var(--paper);cursor:pointer}
+.case-summary{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:22px;border-top:1px solid var(--rule);padding-top:18px}
+.case-title{font-family:ReportSerif,Georgia,serif;font-size:1.7rem;line-height:1.2;margin:0 0 5px}
+.case-time{font-family:ReportMono,monospace;font-size:.85rem;color:var(--muted)}
+.verdict{font-weight:700;letter-spacing:.03em;white-space:nowrap}
+.verdict.pass{color:var(--pass)}.verdict.flag{color:var(--flag)}.verdict.deferred{color:var(--deferred)}
+.analysis{max-width:790px;color:var(--muted);margin:16px 0 20px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 26px;border-top:1px solid var(--rule)}
+.fact{padding:13px 0;border-bottom:1px solid var(--rule);min-width:0}
+.fact dt{font-family:ReportMono,monospace;text-transform:uppercase;letter-spacing:.045em;font-size:.74rem;color:var(--muted);margin-bottom:4px}
+.fact dd{margin:0;overflow-wrap:anywhere}
+.fact .raw{white-space:pre-wrap;font-family:ReportMono,monospace;font-size:.88rem}
+.pair{margin-top:16px;color:var(--muted)}
+.pair strong{color:var(--ink)}
+.notes{padding:26px 0 0}
+.notes h2{font-family:ReportSerif,Georgia,serif;font-size:1.65rem;font-weight:400;margin:0 0 13px}
+.notes-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 30px}
+.notes p{margin:0;padding:11px 0;border-top:1px solid var(--rule);font-size:.95rem}
+footer{display:flex;justify-content:space-between;gap:20px;margin-top:27px;padding-top:14px;border-top:1px solid var(--ink);font-size:.87rem;color:var(--muted)}
+footer strong{color:var(--ink);font-weight:600}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:680px){.wrap{padding:20px 16px 28px}.masthead{align-items:flex-start}.issue{font-size:.73rem}.intro{padding:28px 0 25px}.ledger{padding:19px 16px}.ledger-top{display:block}.duration{display:block;margin-top:5px}.timeline{gap:2px}.mark .shape{font-size:.63rem}.section-head{align-items:flex-start;flex-direction:column}.case-nav{width:100%}.case-nav button{flex:1}.case-summary{gap:12px}.facts,.notes-grid{grid-template-columns:1fr}.select-row{align-items:flex-start;flex-direction:column}select{width:100%}footer{flex-direction:column;gap:6px}}
+@media(max-width:360px){.wrap{padding-left:12px;padding-right:12px}.ledger{padding-left:12px;padding-right:12px}.timeline{gap:1px}.issue{white-space:normal}.brand{gap:7px}.case-summary{flex-wrap:wrap}.verdict{white-space:normal}}
+	@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+@media print{body{font-size:12pt}.wrap{max-width:none;padding:0}.ledger{print-color-adjust:exact;-webkit-print-color-adjust:exact}.mark{min-height:20px}}
+</style>
+<style>
+.ledger{--pass:#65e4c8;--flag:#ff94ae;--deferred:#b0c5d6}
+.mark.pass{background:var(--pass)}.mark.flag{background:var(--flag)}.mark.deferred{background:var(--deferred)}
+body{line-height:1.5}
+h1{text-wrap:balance}
+p{text-wrap:pretty}
+.dek,.analysis,.notes p{font-family:ReportSerif,serif;font-size:1.25rem;line-height:1.4}
+.case-title{font-weight:400}.brand{white-space:nowrap}.issue{white-space:normal}
+.case-nav button,select,button{min-width:44px;cursor:pointer}
+select{font-size:.92rem;min-width:0}
+::selection{background:var(--ink);color:var(--paper)}
+@media(min-width:910px){.jump-row,.select-row{display:inline-flex}.select-row{float:right}.select-row label{font-size:.86rem}.intro{max-width:none}}
+@media(max-width:680px){.timeends{font-size:.75rem;gap:12px}.timeends span:last-child{text-align:right}.legend{gap:8px 14px}.legend-item{font-size:.78rem;gap:5px}.case-summary{flex-direction:column}.dek,.notes p,.analysis{font-size:1.125rem}.ledger-range{font-size:.85rem}select{font-size:.79rem}.brand{gap:6px}.masthead{gap:12px}.timeline{gap:1px}}
+</style><style>
+
+.coa-report .masthead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--rule);
+}
+.coa-report .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  letter-spacing: .025em;
+}
+.coa-report .brand svg {
+  width: 34px;
+  height: 34px;
+  flex: none;
+}
+.coa-report .issue {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  color: var(--ink);
+  font: .83rem/1.2 ReportMono, monospace;
+  text-align: right;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+.coa-report .intro {
+  display: grid;
+  grid-template-columns: minmax(220px, .72fr) minmax(0, 1.28fr);
+  align-items: start;
+  gap: clamp(24px, 4vw, 52px);
+  padding: 32px 0;
+}
+.coa-report .story {
+  padding-top: 3px;
+}
+.coa-report h1 {
+  margin: 0 0 14px;
+  font: 400 clamp(2.5rem, 5.2vw, 4.7rem)/1.02 ReportSerif, Georgia, serif;
+  letter-spacing: -.035em;
+}
+.coa-report .proof {
+  position: relative;
+  display: inline-block;
+  padding: 0 .12em;
+  white-space: nowrap;
+}
+.coa-report .proof::after {
+  position: absolute;
+  inset: -.1em -.13em -.02em;
+  border: 2px solid var(--flag);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+  transform: rotate(-7deg);
+}
+.coa-report .dek {
+  max-width: 340px;
+  margin: 0;
+  color: var(--muted);
+  font: 1.33rem/1.3 ReportSerif, Georgia, serif;
+}
+.coa-report .byline {
+  display: grid;
+  gap: 3px;
+  margin: 16px 0 0;
+  color: var(--muted);
+  font: .84rem/1.4 ReportMono, monospace;
+}
+.coa-report .evidence {
+  position: relative;
+  padding: 15px 19px 13px;
+  background: var(--white);
+  border: 1px solid var(--rule);
+}
+.coa-report .evidence-title {
+  margin: 0 0 9px;
+  color: var(--muted);
+  font: .82rem/1.3 ReportMono, monospace;
+}
+.coa-report .result {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 4px 15px;
+  padding: 10px 0 11px 15px;
+  border-top: 1px solid var(--rule);
+}
+.coa-report .result::before {
+  position: absolute;
+  top: -1px;
+  bottom: -1px;
+  left: 0;
+  width: 1px;
+  background: var(--rule);
+  content: "";
+}
+.coa-report .result::after {
+  position: absolute;
+  top: 19px;
+  left: -3px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--pass);
+  content: "";
+}
+.coa-report .result.flagged::after {
+  background: var(--flag);
+}
+.coa-report .request {
+  color: var(--muted);
+  font: .84rem/1.35 ReportMono, monospace;
+  overflow-wrap: anywhere;
+}
+.coa-report .status {
+  grid-column: 2; grid-row: 1 / 4;
+  align-self: center;
+  min-width: 58px;
+  font: 400 clamp(1.8rem, 3vw, 2.55rem)/1 ReportSerif, Georgia, serif;
+  letter-spacing: -.04em;
+}
+.coa-report .result-copy {
+  margin: 0;
+  color: var(--ink);
+  font: 1.14rem/1.4 ReportSerif, Georgia, serif;
+}
+.coa-report .role {
+  color: var(--pass);
+  font: .84rem/1.3 ReportMono, monospace;
+}
+.coa-report .flagged .role {
+  color: var(--flag);
+}
+.coa-report .destination {
+  margin: 4px 0 0;
+  padding-left: 10px;
+  border-left: 1px solid var(--flag);
+  color: var(--muted);
+  font: .75rem/1.4 ReportSerif, Georgia, serif;
+}
+.coa-report details {
+  border-top: 1px solid var(--rule);
+}
+.coa-report summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  color: var(--ink);
+  cursor: pointer;
+  font: .89rem/1.3 ReportMono, monospace;
+  list-style: none;
+}
+.coa-report summary::-webkit-details-marker {
+  display: none;
+}
+.coa-report summary::before {
+  width: 1.1em;
+  content: "+";
+  color: var(--flag);
+}
+.coa-report details[open] > summary::before {
+  content: "−";
+}
+.coa-report .responses {
+  padding: 0 0 8px 1.1em;
+}
+.coa-report .responses p {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font: 1.13rem/1.4 ReportSerif, Georgia, serif;
+  overflow-wrap: anywhere;
+}
+.coa-report a:hover {
+  color: var(--flag);
+}
+.coa-report summary:hover {
+  color: var(--flag);
+}
+.coa-report :focus-visible {
+  outline: 3px solid var(--flag);
+  outline-offset: 3px;
+}
+@media (max-width: 800px) {
+  
+  .coa-report .intro {
+    grid-template-columns: 1fr;
+    gap: 17px;
+    padding-top: 18px;
+  }
+  .coa-report .story {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(145px, .7fr);
+    align-items: end;
+    gap: 8px 16px;
+  }
+  .coa-report h1 {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+    font-size: clamp(2.45rem, 9vw, 4rem);
+  }
+  .coa-report .dek {
+    font-size: 1.1rem;
+  }
+  .coa-report .byline {
+    margin-top: 0;
+    font-size: .78rem;
+  }
+  .coa-report .evidence {
+    padding: 10px 13px 8px;
+  }
+}
+@media (max-width: 560px) {
+  .coa-report .story {
+    grid-template-columns: 1fr;
+  }
+  .coa-report .byline {
+    margin-top: 1px;
+  }
+  .coa-report .evidence {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+  .coa-report .result {
+    gap: 4px 8px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .coa-report *,
+  .coa-report *::before,
+  .coa-report *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+.coa-report .intro{max-width:none}
+.coa-report .status{color:var(--pass);text-align:right}
+.coa-report .flagged .status{color:var(--flag)}
+.coa-report .result-copy{max-width:33ch}
+.coa-report .role{font-weight:700;grid-column:1;grid-row:1}
+.coa-report .request{grid-column:1;grid-row:3}
+.coa-report .summary-action{color:var(--white);background:var(--ink);padding:0 12px}
+.coa-report .summary-action:hover{background:var(--muted);color:var(--white)}
+.coa-report .summary-action:before{color:var(--white)}
+.coa-report details[open] .show-check,.coa-report details:not([open]) .hide-check{display:none}
+.coa-report summary:active,.coa-report a:active{transform:translateY(1px)}
+.coa-report summary{transition:transform 160ms ease}
+@media(prefers-reduced-motion:no-preference){
+.coa-report details[open]>.result,.coa-report details[open]>.responses{animation:reveal 220ms ease-out}
+@keyframes reveal{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+}
+@media(max-width:560px){.coa-report .intro{padding-bottom:24px}.coa-report .story{gap:12px}.coa-report .masthead{gap:8px}.coa-report .issue{font-size:.8rem}.coa-report .result-copy{font-size:1.05rem}.coa-report .evidence-title{font-size:.79rem}.coa-report .request{font-size:.76rem}}
+.ledger h2{line-height:1.14}
+select{background:var(--white)}
+.fact dt{font-size:.8rem}
+.ledger-title:focus{outline-color:var(--white)}
+footer strong{white-space:normal}
+</style>
+<meta name="theme-color" content="#102439">
+</head>
+<body>
+<main class="wrap coa-report">
+
+<header class="masthead">
+  <div class="brand">
+    <svg viewBox="0 0 38 38" role="img" aria-label="CallOut AI mark">
+      <path d="M11 7H6v24h5M27 7h5v24h-5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="m13 19 4 4 8-9" fill="none" stroke="var(--pass)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    </svg>
+    <span>CallOut AI</span>
+  </div>
+  <a class="issue" href="#ledger-title">Night 01 ↓</a>
+</header>
+<section class="intro" aria-label="Report introduction and evidence">
+  <div class="story">
+    <h1>What did the <span class="proof">200</span> miss?</h1>
+    <p class="dek">CallOut AI catches broken links that automated checks miss. A second AI follows the link before you trust the first verdict.</p>
+    <p class="byline">
+      <span>Local appeal / 18 Dec 2026</span>
+      <span>Omega with ChatGPT via Tirion</span>
+    </p>
+  </div>
+  <div class="evidence" role="group" aria-label="Link destination evidence">
+    <p class="evidence-title">Two agents reviewed one link</p>
+    <div class="result">
+      <span class="request">GET /owner/broken</span>
+      <strong class="status">200</strong>
+      <span class="role">Reviewer / PASS</span>
+      <p class="result-copy">The first page loaded. The reviewer saw only its status code.</p>
+    </div>
+    <details open id="appeal">
+      <summary class="summary-action"><span class="show-check">Follow the link</span><span class="hide-check">Hide destination check</span></summary>
+      <div class="result flagged">
+        <span class="request">GET /owner/missing</span>
+        <strong class="status">404</strong>
+        <span class="role">Advocate / FLAG</span>
+        <p class="result-copy">The next page was missing. The second agent overturned the pass.</p>
+      </div>
+    </details>
+    <details id="responses">
+      <summary>Read both AI responses</summary>
+      <div class="responses">
+        <p><strong>Reviewer</strong> PASS — The first hop returned HTTP 200, matching the uptime check’s expected status.</p>
+        <p><strong>Advocate</strong> FLAG — GET /owner/broken returned 200, but its destination GET /owner/missing returned 404, so the owner journey fails despite the first hop matching the uptime check.</p>
+      </div>
+    </details>
+  </div>
+</section>
+<section class="ledger" aria-labelledby="ledger-title">
+  <div class="ledger-top"><h2 id="ledger-title">Night 01 / 17 Dec 2026</h2><div class="duration">6h 00m 42s</div></div>
+  <p class="ledger-range">06:22:41 to 12:23:23 WITA</p>
+  <div class="ledger-meta">Earlier run on a local test site. 73 checks, 44 complete verdict pairs, no reversals.</div>
+  <div id="timeline" class="timeline" role="group" aria-label="73 checks in scheduled order"></div>
+  <div class="timeends"><span>06:22:41 scheduled</span><span>12:22:41 scheduled</span></div>
+  <div class="legend" aria-label="Outcome totals">
+    <span class="legend-item"><i class="swatch pass" aria-hidden="true"></i><strong>33</strong> PASS</span>
+    <span class="legend-item"><i class="swatch flag" aria-hidden="true"></i><strong>11</strong> FLAG</span>
+    <span class="legend-item"><i class="swatch deferred" aria-hidden="true"></i><strong>29</strong> DEFERRED</span>
+  </div>
+</section>
+<section class="inspector" aria-labelledby="inspect-title">
+  <div class="section-head"><h2 class="section-title" id="inspect-title">Inspect a case</h2><div class="case-nav"><button type="button" id="prev" aria-label="Previous case">Previous</button><button type="button" id="next" aria-label="Next case">Next</button></div></div>
+  <div class="jump-row" aria-label="Jump to notable case"><span class="jump-label">Go to</span><button type="button" data-jump="6">06</button><button type="button" data-jump="53">53</button><button type="button" data-jump="21">21</button></div>
+  <div class="select-row"><label for="case-select">Scheduled slot</label><select id="case-select"></select></div>
+  <div id="case-detail" aria-live="polite" aria-atomic="true"></div>
+</section>
+<section class="notes" aria-labelledby="notes-title">
+  <h2 id="notes-title">Night 01 evidence notes</h2>
+  <div class="notes-grid">
+    <p>33 passed. 11 flagged with 10 status mismatches and one body flag. No reversals.</p>
+    <p>29 deferred. 28 stopped at the advocate and one at the reviewer. The final local gateway response was HTTP 429. Its first cause is unknown.</p>
+    <p>Omega / Qwen3.7 Flash. Historical local fixtures only.</p>
+  </div>
+</section>
+<footer><span>Separate local tests on 17 and 18 December 2026.</span><span><strong>Made by Novita Komalasari</strong></span></footer>
+</main>
+<script>
+(() => {
+  const rows=__ROWS__;
+  const start=Date.UTC(2026,11,17,6,22,41);
+  const timeline=document.getElementById('timeline');
+  const select=document.getElementById('case-select');
+  const detail=document.getElementById('case-detail');
+  const expectedSlots=Array.from({length:73},(_,i)=>i);
+  const bySlot=new Map(rows.map(row=>[row[0],row]));
+  const pad=n=>String(n).padStart(2,'0');
+  const timeFor=slot=>{const d=new Date(start+slot*300000);return `${pad(d.getUTCHours())}:${pad(d.getUTCMinutes())}:${pad(d.getUTCSeconds())} WITA`};
+  const safe=value=>value == null || value === '' ? '(empty)' : String(value);
+  const parseEvidence=text=>{
+    const input=String(text||'');
+    let index=0;
+    const consume=value=>{
+      if(!input.startsWith(value,index)) return false;
+      index+=value.length;
+      return true;
+    };
+    const field=(end,validate)=>{
+      const start=index;
+      while(index<input.length&&!input.startsWith(end,index)) index++;
+      const value=input.slice(start,index);
+      return index>start&&validate(value)?value:'';
+    };
+    const validRole=value=>value==='guest'||value==='owner';
+    const validMethod=value=>['GET','POST','PUT','PATCH','DELETE','HEAD','OPTIONS'].includes(value);
+    const token=value=>!/\s/.test(value);
+    const digits=value=>/^\d+$/.test(value);
+    const role=field(' ',validRole);
+    if(!role||!consume(' ')) return {};
+    const method=field(' ',validMethod);
+    if(!method||!consume(' ')) return {};
+    const url=field(' ',token);
+    if(!url||!consume(' -> HTTP ')) return {};
+    const observed=field('; expected ',digits);
+    if(!observed||!consume('; expected ')) return {};
+    const expected=field('; canonical resource ',digits);
+    if(!expected||!consume('; canonical resource ')) return {};
+    const canonical=field('; content ',token);
+    if(!canonical||!consume('; content ')) return {};
+    if(input.length-index<2||input[index]!=='"'||!input.endsWith('"')) return {};
+    const content=input.slice(index+1,-1);
+    return {role,method,url,observed,expected,canonical,content};
+  };
+  let current=53;
+  function make(tag,cls,text){const el=document.createElement(tag);if(cls)el.className=cls;if(text!==undefined)el.textContent=text;return el}
+  function render(slot){
+    if(!Number.isInteger(slot)||slot<0||slot>72)return;
+    current=slot;select.value=String(slot);
+    timeline.querySelectorAll('.mark').forEach(b=>b.setAttribute('aria-current',String(Number(b.dataset.slot)===slot)));
+    const row=bySlot.get(slot), verdict=row?row[2]:'DEFERRED', evidence=row?row[1]:'';
+    const normalized=['PASS','FLAG','DEFERRED'].includes(verdict)?verdict:'DEFERRED';
+    const title=slot===53?'Broken destination':slot===6?'Slot 06 review':slot===21?'Deferred at slot 21':`Scheduled check ${pad(slot)}`;
+    detail.replaceChildren();
+    const summary=make('div','case-summary');const heading=make('div');heading.append(make('h3','case-title',title),make('div','case-time',`Slot ${slot} scheduled / ${timeFor(slot)}`));
+    summary.append(heading,make('div',`verdict ${normalized.toLowerCase()}`,normalized));detail.append(summary);
+    let analysis;
+    if(slot===53)analysis='Both agents flagged this page despite its HTTP 200 status. The separate owner check in case 23 returned 404 for the linked page.';
+    else if(slot===6)analysis='The guest received HTTP 404 instead of HTTP 403. This alone does not prove a leak.';
+    else if(slot===21)analysis='No complete verdict pair was recorded. The first cause is unknown.';
+    else analysis=normalized==='DEFERRED'?'No complete verdict pair was recorded.':`The reviewer and advocate both returned ${normalized}.`;
+    detail.append(make('p','analysis',analysis));
+    const f=parseEvidence(evidence);const dl=make('dl','facts');
+    [['Role',f.role],['Method',f.method],['URL',f.url],['Observed status',f.observed],['Expected status',f.expected],['Canonical resource',f.canonical],['Content',f.content]].forEach(([label,value])=>{const box=make('div','fact');box.append(make('dt','',label),make('dd',label==='Content'?'raw':'',safe(value)));dl.append(box)});
+    const evidenceBox=make('div','fact');evidenceBox.append(make('dt','','Fixture evidence, verbatim'),make('dd','raw',safe(evidence)));dl.append(evidenceBox);detail.append(dl);
+    if(slot===53){const pair=make('p','pair');pair.append(document.createTextNode('Inspect the linked page. '));const jump=make('button','','Go to 23');jump.type='button';jump.addEventListener('click',()=>render(23));pair.append(jump);detail.append(pair)}
+  }
+  expectedSlots.forEach(slot=>{
+    const row=bySlot.get(slot),v=row&&['PASS','FLAG','DEFERRED'].includes(row[2])?row[2]:'DEFERRED';
+    const button=make('div',`mark ${v.toLowerCase()}`);button.dataset.slot=String(slot);button.style.setProperty('--bar',`${v==='FLAG'?40:v==='PASS'?25:12}px`);button.setAttribute('aria-current',String(slot===current));timeline.append(button);
+    const option=make('option','',`Slot ${pad(slot)} / ${timeFor(slot)} / ${v}`);option.value=String(slot);select.append(option);
+  });
+  select.addEventListener('change',()=>render(Number(select.value)));
+  document.querySelectorAll('[data-jump]').forEach(button=>button.addEventListener('click',()=>render(Number(button.dataset.jump))));
+  document.getElementById('prev').addEventListener('click',()=>render((current+72)%73));
+  document.getElementById('next').addEventListener('click',()=>render((current+1)%73));
+  render(53);
+})();
+</script>
+</body>
+<!--
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Liberation Fonts
+Source: https://github.com/liberationfonts
+
+Files: *
+Copyright:
+ Digitized data copyright (c) 2010 Google Corporation with Reserved Font Arimo, Tinos and Cousine.
+ Copyright (c) 2012 Red Hat, Inc. with Reserved Font Name Liberation.
+License: SIL-OFL-1.1
+ This Font Software is licensed under the SIL Open Font License,
+ Version 1.1.
+ .
+ This license is copied below, and is also available with a FAQ at:
+ http://scripts.sil.org/OFL
+ .
+ SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+ .
+ PREAMBLE The goals of the Open Font License (OFL) are to stimulate
+ worldwide development of collaborative font projects, to support the font
+ creation efforts of academic and linguistic communities, and to provide
+ a free and open framework in which fonts may be shared and improved in
+ partnership with others.
+ .
+ The OFL allows the licensed fonts to be used, studied, modified and
+ redistributed freely as long as they are not sold by themselves.
+ The fonts, including any derivative works, can be bundled, embedded,
+ redistributed and/or sold with any software provided that any reserved
+ names are not used by derivative works.  The fonts and derivatives,
+ however, cannot be released under any other type of license.  The
+ requirement for fonts to remain under this license does not apply to
+ any document created using the fonts or their derivatives.
+ .
+ .
+ .
+ DEFINITIONS
+ "Font Software" refers to the set of files released by the Copyright
+ Holder(s) under this license and clearly marked as such.
+ This may include source files, build scripts and documentation.
+ .
+ "Reserved Font Name" refers to any names specified as such after the
+ copyright statement(s).
+ .
+ "Original Version" refers to the collection of Font Software components
+ as distributed by the Copyright Holder(s).
+ .
+ "Modified Version" refers to any derivative made by adding to, deleting,
+ or substituting ? in part or in whole ?
+ any of the components of the Original Version, by changing formats or
+ by porting the Font Software to a new environment.
+ .
+ "Author" refers to any designer, engineer, programmer, technical writer
+ or other person who contributed to the Font Software.
+ .
+ .
+ PERMISSION & CONDITIONS
+ .
+ Permission is hereby granted, free of charge, to any person obtaining a
+ copy of the Font Software, to use, study, copy, merge, embed, modify,
+ redistribute, and sell modified and unmodified copies of the Font
+ Software, subject to the following conditions:
+ .
+ 1) Neither the Font Software nor any of its individual components,in
+    Original or Modified Versions, may be sold by itself.
+ .
+ 2) Original or Modified Versions of the Font Software may be bundled,
+    redistributed and/or sold with any software, provided that each copy
+    contains the above copyright notice and this license. These can be
+    included either as stand-alone text files, human-readable headers or
+    in the appropriate machine-readable metadata fields within text or
+    binary files as long as those fields can be easily viewed by the user.
+ .
+ 3) No Modified Version of the Font Software may use the Reserved Font
+    Name(s) unless explicit written permission is granted by the
+    corresponding Copyright Holder. This restriction only applies to the
+    primary font name as presented to the users.
+ .
+ 4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+    Software shall not be used to promote, endorse or advertise any
+    Modified Version, except to acknowledge the contribution(s) of the
+    Copyright Holder(s) and the Author(s) or with their explicit written
+    permission.
+ .
+ 5) The Font Software, modified or unmodified, in part or in whole, must
+    be distributed entirely under this license, and must not be distributed
+    under any other license. The requirement for fonts to remain under
+    this license does not apply to any document created using the Font
+    Software.
+ .
+ .
+ .
+ TERMINATION
+ This license becomes null and void if any of the above conditions are not met.
+ .
+ .
+ .
+ DISCLAIMER
+ THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+ OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT.  IN NO EVENT SHALL THE
+ COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER
+ DEALINGS IN THE FONT SOFTWARE.
+ .
+
+-->
+</html>

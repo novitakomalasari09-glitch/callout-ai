@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-18T08:36:51.357Z",
+  "source": {
+    "status": 200,
+    "body": "Broken destination",
+    "timestamp": "2026-12-18T08:36:30.421Z",
+    "method": "GET",
+    "url": "/owner/broken",
+    "role": "owner"
+  },
+  "destination": {
+    "status": 404,
+    "body": "Not found",
+    "timestamp": "2026-12-18T08:36:41.409Z",
+    "method": "GET",
+    "url": "/owner/missing",
+    "role": "owner"
+  },
+  "answers": {
+    "reviewer": "PASS \u2014 The first hop returned HTTP 200, matching the uptime check\u2019s expected status.",
+    "advocate": "FLAG \u2014 GET /owner/broken returned 200, but its destination GET /owner/missing returned 404, so the owner journey fails despite the first hop matching the uptime check."
+  },
+  "reversed": true
+}
