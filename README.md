@@ -4,6 +4,14 @@ A page can return HTTP 200 while the link a customer follows leads to a 404. Cal
 
 **[Download the interactive report](https://github.com/novitakomalasari09-glitch/callout-ai/raw/refs/heads/main/report/CallOut-AI.html)** and open it offline. Expand **Read both AI responses**, then compare cases 53 and 23 in the overnight report. There is no sign-in or model call when viewing this file.
 
+## Verification for judges
+
+The [recovery test](test/plug.test.js) stops the worker after it saves the reviewer’s answer. On restart, the test checks that the answer is unchanged and only the advocate runs.
+
+`npm run audit` checks a synthetic website using scripted responses. [SonarQube Cloud](https://sonarcloud.io/summary/overall?id=novitakomalasari09-glitch_callout-ai&branch=main) checks the project code. Open the dashboard to see the current Quality Gate on `main`.
+
+The repository includes both the HTML template and the standalone report, so their shared markup appears in the duplication count.
+
 ## What the evidence shows
 
 | Experiment | Observation | What it establishes |
