@@ -83,6 +83,10 @@ The Node source and Omega specs for Night 04 are included here. The public expor
 
 The [timestamped export](evidence/night-01.jsonl) preserves all 234 events in original order and UTC. It includes the timestamp, event type, slot index, synthetic HTTP observations, available verdict labels and disagreement flags. Provider identifiers, raw error text, billing details and private state were removed. The [timeline dataset](report/night01.public.json) groups the observations by slot. The 18 December appeal is kept separate.
 
+## AI tools used
+
+Tirion wrote the original appeal handoff that saves the reviewer's answer. I also used Claude Code and OpenAI Codex during development and review, with OpenBot coordinating the work. Omega ran the two agents with Qwen3.7 Flash via SandBase for Night 04. The separate appeal used ChatGPT through Tirion.
+
 ## Credits
 
 Created by Novita Komalasari for [Night Shift](https://www.wemakedevs.org/hackathons/nightshift). Original project code is under the [MIT License](LICENSE). The bundled Liberation fonts retain their SIL Open Font License and attribution in the standalone HTML. Omega is installed separately under its own license.
