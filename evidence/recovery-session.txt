@@ -1,0 +1,15 @@
+Offline recovery capture, scripted responses. UTC time of day, 18 Dec 2026. Separate from Night 04.
+18:25:31.272 clip-91   PID 1959975 START
+18:25:31.326 GET /private?clip=91  guest 403  owner 200
+18:25:32.446 Saved reviewer  e0bce7cb884e
+18:25:32.448 Sending SIGKILL to PID 1959975
+18:25:32.484 Process exit    SIGKILL
+18:25:33.690 Restarting handoff.mjs
+18:25:33.805 clip-91   PID 1960012 RESUME
+18:25:33.815 Loaded reviewer e0bce7cb884e
+18:25:35.027 Omega finished advocate
+18:25:35.028 Reviewer output e0bce7cb884e
+18:25:35.029 Roles executed  advocate
+18:25:35.029 Same answer     true
+18:25:35.029 Same run ID     true
+18:25:35.038 Process exit    0

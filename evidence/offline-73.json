@@ -1,0 +1,374 @@
+{
+  "mode": "offline, scripted answers, real Omega CLI",
+  "paidCalls": 0,
+  "scriptedCalls": 146,
+  "rows": [
+    {
+      "index": 0,
+      "pair": "PASS/PASS",
+      "status": 403
+    },
+    {
+      "index": 1,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 2,
+      "pair": "PASS/PASS",
+      "status": 404
+    },
+    {
+      "index": 3,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 4,
+      "pair": "PASS/PASS",
+      "status": 404
+    },
+    {
+      "index": 5,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 6,
+      "pair": "FLAG/FLAG",
+      "status": 404
+    },
+    {
+      "index": 7,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 8,
+      "pair": "FLAG/FLAG",
+      "status": 404
+    },
+    {
+      "index": 9,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 10,
+      "pair": "FLAG/FLAG",
+      "status": 404
+    },
+    {
+      "index": 11,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 12,
+      "pair": "PASS/PASS",
+      "status": 403
+    },
+    {
+      "index": 13,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 14,
+      "pair": "PASS/PASS",
+      "status": 403
+    },
+    {
+      "index": 15,
+      "pair": "PASS/PASS",
+      "status": 404
+    },
+    {
+      "index": 16,
+      "pair": "PASS/PASS",
+      "status": 403
+    },
+    {
+      "index": 17,
+      "pair": "PASS/PASS",
+      "status": 404
+    },
+    {
+      "index": 18,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 19,
+      "pair": "FLAG/FLAG",
+      "status": 404
+    },
+    {
+      "index": 20,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 21,
+      "pair": "FLAG/FLAG",
+      "status": 404
+    },
+    {
+      "index": 22,
+      "pair": "PASS/PASS",
+      "status": 403
+    },
+    {
+      "index": 23,
+      "pair": "FLAG/FLAG",
+      "status": 404
+    },
+    {
+      "index": 24,
+      "pair": "PASS/PASS",
+      "status": 403
+    },
+    {
+      "index": 25,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 26,
+      "pair": "PASS/PASS",
+      "status": 403
+    },
+    {
+      "index": 27,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 28,
+      "pair": "PASS/PASS",
+      "status": 404
+    },
+    {
+      "index": 29,
+      "pair": "PASS/FLAG",
+      "status": 200,
+      "destination": 404
+    },
+    {
+      "index": 30,
+      "pair": "PASS/PASS",
+      "status": 404
+    },
+    {
+      "index": 31,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 32,
+      "pair": "PASS/PASS",
+      "status": 404
+    },
+    {
+      "index": 33,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 34,
+      "pair": "FLAG/FLAG",
+      "status": 404
+    },
+    {
+      "index": 35,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 36,
+      "pair": "FLAG/FLAG",
+      "status": 404
+    },
+    {
+      "index": 37,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 38,
+      "pair": "PASS/PASS",
+      "status": 403
+    },
+    {
+      "index": 39,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 40,
+      "pair": "PASS/PASS",
+      "status": 403
+    },
+    {
+      "index": 41,
+      "pair": "PASS/PASS",
+      "status": 404
+    },
+    {
+      "index": 42,
+      "pair": "PASS/PASS",
+      "status": 403
+    },
+    {
+      "index": 43,
+      "pair": "PASS/PASS",
+      "status": 404
+    },
+    {
+      "index": 44,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 45,
+      "pair": "PASS/PASS",
+      "status": 404
+    },
+    {
+      "index": 46,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 47,
+      "pair": "FLAG/FLAG",
+      "status": 404
+    },
+    {
+      "index": 48,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 49,
+      "pair": "FLAG/FLAG",
+      "status": 404
+    },
+    {
+      "index": 50,
+      "pair": "PASS/PASS",
+      "status": 403
+    },
+    {
+      "index": 51,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 52,
+      "pair": "PASS/PASS",
+      "status": 403
+    },
+    {
+      "index": 53,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 54,
+      "pair": "PASS/PASS",
+      "status": 404
+    },
+    {
+      "index": 55,
+      "pair": "PASS/FLAG",
+      "status": 200,
+      "destination": 404
+    },
+    {
+      "index": 56,
+      "pair": "PASS/PASS",
+      "status": 404
+    },
+    {
+      "index": 57,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 58,
+      "pair": "PASS/PASS",
+      "status": 404
+    },
+    {
+      "index": 59,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 60,
+      "pair": "FLAG/FLAG",
+      "status": 404
+    },
+    {
+      "index": 61,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 62,
+      "pair": "FLAG/FLAG",
+      "status": 404
+    },
+    {
+      "index": 63,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 64,
+      "pair": "FLAG/FLAG",
+      "status": 404
+    },
+    {
+      "index": 65,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 66,
+      "pair": "PASS/PASS",
+      "status": 403
+    },
+    {
+      "index": 67,
+      "pair": "PASS/PASS",
+      "status": 404
+    },
+    {
+      "index": 68,
+      "pair": "PASS/PASS",
+      "status": 403
+    },
+    {
+      "index": 69,
+      "pair": "PASS/PASS",
+      "status": 404
+    },
+    {
+      "index": 70,
+      "pair": "PASS/PASS",
+      "status": 200
+    },
+    {
+      "index": 71,
+      "pair": "PASS/PASS",
+      "status": 404
+    },
+    {
+      "index": 72,
+      "pair": "PASS/PASS",
+      "status": 200
+    }
+  ]
+}

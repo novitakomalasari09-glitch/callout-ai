@@ -1,0 +1,37 @@
+{
+  "mode": "Strict format pilot. Earlier revision, synthetic local site, metered model, no retries.",
+  "model": "alibaba/qwen3.7-flash",
+  "startedAt": "2026-12-19T07:25:55.846Z",
+  "completedAt": "2026-12-19T07:27:19.591Z",
+  "calls": 5,
+  "rows": [
+    {
+      "index": 28,
+      "page": 404,
+      "destination": null,
+      "deferred": {
+        "role": "reviewer",
+        "code": "INVALID_FACT_FORMAT",
+        "contentBytes": 4
+      }
+    },
+    {
+      "index": 29,
+      "page": 200,
+      "destination": 404,
+      "reviewer": "PASS observed 200 expected 200",
+      "deferred": {
+        "role": "advocate",
+        "code": "INVALID_FACT_FORMAT",
+        "contentBytes": 4
+      }
+    },
+    {
+      "index": 55,
+      "page": 200,
+      "destination": 404,
+      "reviewer": "PASS observed 200 expected 200",
+      "advocate": "FLAG observed 200/404 expected 200/200"
+    }
+  ]
+}

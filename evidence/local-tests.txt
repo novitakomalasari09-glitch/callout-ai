@@ -1,0 +1,39 @@
+Local tests on Node.js 24, scripted responses, no paid provider calls.
+✔ appeal uses the fixture, persists the reviewer before advocacy, and reverses on cited destination 404 (40.042267ms)
+✔ appeal rejects an advocate call before reviewer persistence (13.038498ms)
+✔ a reversal requires the advocate to cite the destination status (26.738233ms)
+✔ agreeing verdicts are not a reversal (13.461208ms)
+✔ omega demo runs offline by default in an isolated temporary environment (2128.829514ms)
+✔ does not treat malformed checkpoint state as a missing file (9.703034ms)
+✔ guest/owner access, broken link distinction, reversal and crash-resume idempotence (85.251778ms)
+✔ offline Omega crash after reviewer checkpoint resumes advocate only (1875.323853ms)
+ℹ Offline synthetic crash/resume passed; checkpoint durable, reviewer preserved, advocate resumed, paid usage absent.
+✔ concurrent identical requests share one dispatch per role; changed request gets HTTP 409 (61.931468ms)
+✔ duplicate failed requests dispatch once and preserve EMPTY_MODEL_TEXT (19.935462ms)
+✔ interruption after reviewer persistence resumes without another reviewer call and retains its ID (12.844595ms)
+✔ unparseable and DEFER verdicts are rejected with specific codes (11.836309ms)
+✔ 73 distinct scheduled cases have canonical-resource policy expectations (2.973326ms)
+✔ exclusive reservations survive restart and cap is below eight cents (11.265771ms)
+✔ offline smoke runs two actual Omega rounds with sequential two-agent handoff (3830.859558ms)
+✔ request budget counts serialized UTF-8 bytes and leaves pricing margin (0.641111ms)
+✔ usage and pricing take precedence over empty text and finish errors (0.716844ms)
+✔ only a single stopped verdict succeeds and errors retain safe diagnostics (1.175661ms)
+✔ scripted assessment accepts a healthy destination and checks both hops (0.32686ms)
+✔ an exhausted output budget is distinct from empty text and retains only numeric diagnostics (0.361846ms)
+✔ slot 28 allows an expected 404 on guest OPTIONS, using a synthetic answer (4.020158ms)
+✔ slot 29 and 55 require evidence for both hops, including a healthy alternative (1.287311ms)
+✔ invalid and incomplete answers never become a decision (0.837472ms)
+✔ failed validation retains the response ID, never model content or reasoning (1.533368ms)
+✔ an ambiguous advocate result after restart keeps its ID without retry or re-scoring (44.23317ms)
+✔ altered agent stdout cannot replace a valid provider decision (15.486843ms)
+✔ the separate pilot selects three cases and requires explicit metered mode (1.775656ms)
+✔ a standalone label stays a label and can never supply missing evidence (0.845671ms)
+✔ slot 28 carries the exact short model reply through handoff without inventing a fact (13.202843ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9008.004071

@@ -1,0 +1,45 @@
+{
+  "mode": "Scripted examples on the revised build. Original deferred text unavailable.",
+  "paidCalls": 0,
+  "rows": [
+    {
+      "index": 28,
+      "responses": [
+        {
+          "answer": "PASS",
+          "decisionFormat": "label-only"
+        },
+        {
+          "answer": "PASS observed 404 expected 404",
+          "decisionFormat": "model-cited"
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "responses": [
+        {
+          "answer": "PASS observed 200 expected 200",
+          "decisionFormat": "model-cited"
+        },
+        {
+          "answer": "FLAG",
+          "decisionFormat": "label-only"
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "responses": [
+        {
+          "answer": "PASS observed 200 expected 200",
+          "decisionFormat": "model-cited"
+        },
+        {
+          "answer": "FLAG observed 200/404 expected 200/200",
+          "decisionFormat": "model-cited"
+        }
+      ]
+    }
+  ]
+}

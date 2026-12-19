@@ -1,0 +1,10 @@
+Tirion • local appeal • excerpt shown in demo • 18 December 2026
+79  await handoff(c, source, undefined, {
+80  home,
+81  runStore,
+82  label: 'Local two-step appeal via Tirion ChatGPT',
+83  gateway,
+84  persistReviewer: async (output) => {
+85  await save('reviewer', { text: output.answer ?? answers.reviewer });
+86  },
+87  });
