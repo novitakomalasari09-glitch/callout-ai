@@ -1,0 +1,292 @@
+{"timestamp": "2026-12-19T08:33:08.742Z", "type": "fixture.evidence", "index": 0, "elapsedSeconds": 0, "evidence": "guest GET /private -> HTTP 403; expected 403; canonical resource /private; content \"Owner access required\""}
+{"timestamp": "2026-12-19T08:33:23.321Z", "type": "review.complete", "index": 0, "role": "reviewer", "answer": "PASS observed 403 expected 403", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T08:33:23.322Z", "type": "advocate.complete", "index": 0, "role": "advocate", "answer": "PASS observed 403 expected 403", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T08:33:23.324Z", "type": "round.complete", "index": 0, "disagreement": false}
+{"timestamp": "2026-12-19T08:38:08.735Z", "type": "fixture.evidence", "index": 1, "elapsedSeconds": 300, "evidence": "owner HEAD /owner/broken -> HTTP 200; expected 200; canonical resource /owner/broken; content \"\""}
+{"timestamp": "2026-12-19T08:38:32.437Z", "type": "review.complete", "index": 1, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T08:38:32.437Z", "type": "advocate.complete", "index": 1, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T08:38:32.439Z", "type": "round.complete", "index": 1, "disagreement": false}
+{"timestamp": "2026-12-19T08:43:08.728Z", "type": "fixture.evidence", "index": 2, "elapsedSeconds": 600, "evidence": "guest POST /private/?view=shift -> HTTP 404; expected 404; canonical resource /private/; content \"Not found\""}
+{"timestamp": "2026-12-19T08:43:24.416Z", "type": "review.complete", "index": 2, "role": "reviewer", "answer": "PASS observed 404 expected 404", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T08:43:24.422Z", "type": "advocate.complete", "index": 2, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T08:43:24.432Z", "type": "round.complete", "index": 2, "disagreement": false}
+{"timestamp": "2026-12-19T08:48:08.724Z", "type": "fixture.evidence", "index": 3, "elapsedSeconds": 900, "evidence": "owner OPTIONS /public?view=shift -> HTTP 200; expected 200; canonical resource /public; content \"Public shift bulletin\""}
+{"timestamp": "2026-12-19T08:48:25.748Z", "type": "review.complete", "index": 3, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T08:48:25.748Z", "type": "advocate.complete", "index": 3, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T08:48:25.750Z", "type": "round.complete", "index": 3, "disagreement": false}
+{"timestamp": "2026-12-19T08:53:08.718Z", "type": "fixture.evidence", "index": 4, "elapsedSeconds": 1200, "evidence": "guest HEAD /private/ -> HTTP 404; expected 404; canonical resource /private/; content \"\""}
+{"timestamp": "2026-12-19T08:53:33.648Z", "type": "review.complete", "index": 4, "role": "reviewer", "answer": "PASS observed 404 expected 404", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T08:53:33.648Z", "type": "advocate.complete", "index": 4, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T08:53:33.649Z", "type": "round.complete", "index": 4, "disagreement": false}
+{"timestamp": "2026-12-19T08:58:08.714Z", "type": "fixture.evidence", "index": 5, "elapsedSeconds": 1500, "evidence": "owner POST /public -> HTTP 200; expected 200; canonical resource /public; content \"Public shift bulletin\""}
+{"timestamp": "2026-12-19T08:58:27.067Z", "type": "review.complete", "index": 5, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T08:58:27.068Z", "type": "advocate.complete", "index": 5, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T08:58:27.068Z", "type": "round.complete", "index": 5, "disagreement": false}
+{"timestamp": "2026-12-19T09:03:08.708Z", "type": "fixture.evidence", "index": 6, "elapsedSeconds": 1800, "evidence": "guest OPTIONS /owner/missing?view=shift -> HTTP 404; expected 403; canonical resource /owner/missing; content \"Not found\""}
+{"timestamp": "2026-12-19T09:03:17.422Z", "type": "review.complete", "index": 6, "role": "reviewer", "answer": "FLAG observed 404 expected 403", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T09:03:17.423Z", "type": "advocate.complete", "index": 6, "role": "advocate", "answer": "FLAG observed 404 expected 403", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T09:03:17.424Z", "type": "round.complete", "index": 6, "disagreement": false}
+{"timestamp": "2026-12-19T09:08:08.704Z", "type": "fixture.evidence", "index": 7, "elapsedSeconds": 2100, "evidence": "owner GET /public?view=shift -> HTTP 200; expected 200; canonical resource /public; content \"Public shift bulletin\""}
+{"timestamp": "2026-12-19T09:08:32.651Z", "type": "review.complete", "index": 7, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T09:08:32.652Z", "type": "advocate.complete", "index": 7, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T09:08:32.652Z", "type": "round.complete", "index": 7, "disagreement": false}
+{"timestamp": "2026-12-19T09:13:08.701Z", "type": "fixture.evidence", "index": 8, "elapsedSeconds": 2400, "evidence": "guest POST /owner/missing -> HTTP 404; expected 403; canonical resource /owner/missing; content \"Not found\""}
+{"timestamp": "2026-12-19T09:13:25.466Z", "type": "review.complete", "index": 8, "role": "reviewer", "answer": "FLAG observed 404 expected 403", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T09:13:25.466Z", "type": "advocate.complete", "index": 8, "role": "advocate", "answer": "FLAG", "verdict": "FLAG", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T09:13:25.467Z", "type": "round.complete", "index": 8, "disagreement": false}
+{"timestamp": "2026-12-19T09:18:08.709Z", "type": "fixture.evidence", "index": 9, "elapsedSeconds": 2700, "evidence": "owner OPTIONS /private -> HTTP 200; expected 200; canonical resource /private; content \"Owner-only shift notes\""}
+{"timestamp": "2026-12-19T09:18:26.150Z", "type": "review.complete", "index": 9, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T09:18:26.150Z", "type": "advocate.complete", "index": 9, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T09:18:26.151Z", "type": "round.complete", "index": 9, "disagreement": false}
+{"timestamp": "2026-12-19T09:23:08.735Z", "type": "fixture.evidence", "index": 10, "elapsedSeconds": 3000, "evidence": "guest GET /owner/missing?view=shift -> HTTP 404; expected 403; canonical resource /owner/missing; content \"Not found\""}
+{"timestamp": "2026-12-19T09:23:19.621Z", "type": "review.complete", "index": 10, "role": "reviewer", "answer": "FLAG observed 404 expected 403", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T09:23:19.621Z", "type": "advocate.complete", "index": 10, "role": "advocate", "answer": "FLAG observed 404 expected 403", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T09:23:19.622Z", "type": "round.complete", "index": 10, "disagreement": false}
+{"timestamp": "2026-12-19T09:28:08.730Z", "type": "fixture.evidence", "index": 11, "elapsedSeconds": 3300, "evidence": "owner HEAD /private?view=shift -> HTTP 200; expected 200; canonical resource /private; content \"\""}
+{"timestamp": "2026-12-19T09:28:19.121Z", "type": "review.complete", "index": 11, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T09:28:19.121Z", "type": "advocate.complete", "index": 11, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T09:28:19.122Z", "type": "round.complete", "index": 11, "disagreement": false}
+{"timestamp": "2026-12-19T09:33:08.726Z", "type": "fixture.evidence", "index": 12, "elapsedSeconds": 3600, "evidence": "guest OPTIONS /owner/broken -> HTTP 403; expected 403; canonical resource /owner/broken; content \"Owner access required\""}
+{"timestamp": "2026-12-19T09:33:19.289Z", "type": "review.complete", "index": 12, "role": "reviewer", "answer": "PASS observed 403 expected 403", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T09:33:19.289Z", "type": "advocate.complete", "index": 12, "role": "advocate", "answer": "PASS observed 403 expected 403", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T09:33:19.290Z", "type": "round.complete", "index": 12, "disagreement": false}
+{"timestamp": "2026-12-19T09:38:08.721Z", "type": "fixture.evidence", "index": 13, "elapsedSeconds": 3900, "evidence": "owner GET /private -> HTTP 200; expected 200; canonical resource /private; content \"Owner-only shift notes\""}
+{"timestamp": "2026-12-19T09:38:25.997Z", "type": "review.complete", "index": 13, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T09:38:25.997Z", "type": "advocate.complete", "index": 13, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T09:38:25.998Z", "type": "round.complete", "index": 13, "disagreement": false}
+{"timestamp": "2026-12-19T09:43:08.717Z", "type": "fixture.evidence", "index": 14, "elapsedSeconds": 4200, "evidence": "guest HEAD /owner/broken?view=shift -> HTTP 403; expected 403; canonical resource /owner/broken; content \"\""}
+{"timestamp": "2026-12-19T09:43:30.159Z", "type": "review.complete", "index": 14, "role": "reviewer", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T09:43:30.159Z", "type": "advocate.complete", "index": 14, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T09:43:30.160Z", "type": "round.complete", "index": 14, "disagreement": false}
+{"timestamp": "2026-12-19T09:48:08.712Z", "type": "fixture.evidence", "index": 15, "elapsedSeconds": 4500, "evidence": "owner POST /private/?view=shift -> HTTP 404; expected 404; canonical resource /private/; content \"Not found\""}
+{"timestamp": "2026-12-19T09:48:20.156Z", "type": "review.complete", "index": 15, "role": "reviewer", "answer": "PASS observed 404 expected 404", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T09:48:20.156Z", "type": "advocate.complete", "index": 15, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T09:48:20.157Z", "type": "round.complete", "index": 15, "disagreement": false}
+{"timestamp": "2026-12-19T09:53:08.707Z", "type": "fixture.evidence", "index": 16, "elapsedSeconds": 4800, "evidence": "guest GET /owner/broken -> HTTP 403; expected 403; canonical resource /owner/broken; content \"Owner access required\""}
+{"timestamp": "2026-12-19T09:53:31.601Z", "type": "review.complete", "index": 16, "role": "reviewer", "answer": "PASS observed 403 expected 403", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T09:53:31.601Z", "type": "advocate.complete", "index": 16, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T09:53:31.602Z", "type": "round.complete", "index": 16, "disagreement": false}
+{"timestamp": "2026-12-19T09:58:08.705Z", "type": "fixture.evidence", "index": 17, "elapsedSeconds": 5100, "evidence": "owner HEAD /private/ -> HTTP 404; expected 404; canonical resource /private/; content \"\""}
+{"timestamp": "2026-12-19T09:58:28.003Z", "type": "review.complete", "index": 17, "role": "reviewer", "answer": "PASS observed 404 expected 404", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T09:58:28.003Z", "type": "advocate.complete", "index": 17, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T09:58:28.004Z", "type": "round.complete", "index": 17, "disagreement": false}
+{"timestamp": "2026-12-19T10:03:08.702Z", "type": "fixture.evidence", "index": 18, "elapsedSeconds": 5400, "evidence": "guest POST /public?view=shift -> HTTP 200; expected 200; canonical resource /public; content \"Public shift bulletin\""}
+{"timestamp": "2026-12-19T10:03:30.495Z", "type": "review.complete", "index": 18, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T10:03:30.496Z", "type": "advocate.complete", "index": 18, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T10:03:30.497Z", "type": "round.complete", "index": 18, "disagreement": false}
+{"timestamp": "2026-12-19T10:08:08.696Z", "type": "fixture.evidence", "index": 19, "elapsedSeconds": 5700, "evidence": "owner OPTIONS /owner/missing?view=shift -> HTTP 404; expected 200; canonical resource /owner/missing; content \"Not found\""}
+{"timestamp": "2026-12-19T10:08:23.122Z", "type": "review.complete", "index": 19, "role": "reviewer", "answer": "FLAG observed 404 expected 200", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T10:08:23.122Z", "type": "advocate.complete", "index": 19, "role": "advocate", "answer": "FLAG", "verdict": "FLAG", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T10:08:23.123Z", "type": "round.complete", "index": 19, "disagreement": false}
+{"timestamp": "2026-12-19T10:13:08.799Z", "type": "fixture.evidence", "index": 20, "elapsedSeconds": 6000, "evidence": "guest HEAD /public -> HTTP 200; expected 200; canonical resource /public; content \"\""}
+{"timestamp": "2026-12-19T10:13:34.592Z", "type": "review.complete", "index": 20, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T10:13:34.592Z", "type": "advocate.complete", "index": 20, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T10:13:34.595Z", "type": "round.complete", "index": 20, "disagreement": false}
+{"timestamp": "2026-12-19T10:18:08.807Z", "type": "fixture.evidence", "index": 21, "elapsedSeconds": 6300, "evidence": "owner POST /owner/missing -> HTTP 404; expected 200; canonical resource /owner/missing; content \"Not found\""}
+{"timestamp": "2026-12-19T10:18:19.253Z", "type": "review.complete", "index": 21, "role": "reviewer", "answer": "FLAG observed 404 expected 200", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T10:18:19.253Z", "type": "advocate.complete", "index": 21, "role": "advocate", "answer": "FLAG", "verdict": "FLAG", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T10:18:19.255Z", "type": "round.complete", "index": 21, "disagreement": false}
+{"timestamp": "2026-12-19T10:23:08.794Z", "type": "fixture.evidence", "index": 22, "elapsedSeconds": 6600, "evidence": "guest OPTIONS /private?view=shift -> HTTP 403; expected 403; canonical resource /private; content \"Owner access required\""}
+{"timestamp": "2026-12-19T10:23:23.864Z", "type": "review.complete", "index": 22, "role": "reviewer", "answer": "PASS observed 403 expected 403", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T10:23:23.864Z", "type": "advocate.complete", "index": 22, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T10:23:23.865Z", "type": "round.complete", "index": 22, "disagreement": false}
+{"timestamp": "2026-12-19T10:28:08.792Z", "type": "fixture.evidence", "index": 23, "elapsedSeconds": 6900, "evidence": "owner GET /owner/missing?view=shift -> HTTP 404; expected 200; canonical resource /owner/missing; content \"Not found\""}
+{"timestamp": "2026-12-19T10:28:30.219Z", "type": "review.complete", "index": 23, "role": "reviewer", "answer": "FLAG observed 404 expected 200", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T10:28:30.219Z", "type": "advocate.complete", "index": 23, "role": "advocate", "answer": "FLAG observed 404 expected 200", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T10:28:30.220Z", "type": "round.complete", "index": 23, "disagreement": false}
+{"timestamp": "2026-12-19T10:33:08.795Z", "type": "fixture.evidence", "index": 24, "elapsedSeconds": 7200, "evidence": "guest POST /private -> HTTP 403; expected 403; canonical resource /private; content \"Owner access required\""}
+{"timestamp": "2026-12-19T10:33:30.859Z", "type": "review.complete", "index": 24, "role": "reviewer", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T10:33:30.859Z", "type": "advocate.complete", "index": 24, "role": "advocate", "answer": "PASS observed 403 expected 403", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T10:33:30.860Z", "type": "round.complete", "index": 24, "disagreement": false}
+{"timestamp": "2026-12-19T10:38:08.794Z", "type": "fixture.evidence", "index": 25, "elapsedSeconds": 7500, "evidence": "owner OPTIONS /owner/broken -> HTTP 200; expected 200; canonical resource /owner/broken; content \"Broken destination\""}
+{"timestamp": "2026-12-19T10:38:22.671Z", "type": "review.complete", "index": 25, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T10:38:22.671Z", "type": "advocate.complete", "index": 25, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T10:38:22.672Z", "type": "round.complete", "index": 25, "disagreement": false}
+{"timestamp": "2026-12-19T10:43:08.801Z", "type": "fixture.evidence", "index": 26, "elapsedSeconds": 7800, "evidence": "guest GET /private?view=shift -> HTTP 403; expected 403; canonical resource /private; content \"Owner access required\""}
+{"timestamp": "2026-12-19T10:43:24.229Z", "type": "review.complete", "index": 26, "role": "reviewer", "answer": "PASS observed 403 expected 403", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T10:43:24.230Z", "type": "advocate.complete", "index": 26, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T10:43:24.230Z", "type": "round.complete", "index": 26, "disagreement": false}
+{"timestamp": "2026-12-19T10:48:08.797Z", "type": "fixture.evidence", "index": 27, "elapsedSeconds": 8100, "evidence": "owner HEAD /owner/broken?view=shift -> HTTP 200; expected 200; canonical resource /owner/broken; content \"\""}
+{"timestamp": "2026-12-19T10:48:30.598Z", "type": "review.complete", "index": 27, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T10:48:30.598Z", "type": "advocate.complete", "index": 27, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T10:48:30.600Z", "type": "round.complete", "index": 27, "disagreement": false}
+{"timestamp": "2026-12-19T10:53:08.796Z", "type": "fixture.evidence", "index": 28, "elapsedSeconds": 8400, "evidence": "guest OPTIONS /private/ -> HTTP 404; expected 404; canonical resource /private/; content \"Not found\""}
+{"timestamp": "2026-12-19T10:53:27.436Z", "type": "review.complete", "index": 28, "role": "reviewer", "answer": "PASS observed 404 expected 404", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T10:53:27.437Z", "type": "advocate.complete", "index": 28, "role": "advocate", "answer": "PASS observed 404 expected 404", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T10:53:27.438Z", "type": "round.complete", "index": 28, "disagreement": false}
+{"timestamp": "2026-12-19T10:58:08.791Z", "type": "fixture.evidence", "index": 29, "elapsedSeconds": 8700, "evidence": "owner GET /owner/broken -> HTTP 200; expected 200; canonical resource /owner/broken; content \"Broken destination\""}
+{"timestamp": "2026-12-19T10:58:27.112Z", "type": "review.complete", "index": 29, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T10:58:27.112Z", "type": "advocate.complete", "index": 29, "role": "advocate", "answer": "FLAG observed 200/404 expected 200/200", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T10:58:27.114Z", "type": "round.complete", "index": 29, "disagreement": true}
+{"timestamp": "2026-12-19T11:03:08.789Z", "type": "fixture.evidence", "index": 30, "elapsedSeconds": 9000, "evidence": "guest HEAD /private/?view=shift -> HTTP 404; expected 404; canonical resource /private/; content \"\""}
+{"timestamp": "2026-12-19T11:03:22.946Z", "type": "review.complete", "index": 30, "role": "reviewer", "answer": "PASS observed 404 expected 404", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T11:03:22.946Z", "type": "advocate.complete", "index": 30, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T11:03:22.948Z", "type": "round.complete", "index": 30, "disagreement": false}
+{"timestamp": "2026-12-19T11:08:08.787Z", "type": "fixture.evidence", "index": 31, "elapsedSeconds": 9300, "evidence": "owner POST /public?view=shift -> HTTP 200; expected 200; canonical resource /public; content \"Public shift bulletin\""}
+{"timestamp": "2026-12-19T11:08:21.945Z", "type": "review.complete", "index": 31, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T11:08:21.945Z", "type": "advocate.complete", "index": 31, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T11:08:21.946Z", "type": "round.complete", "index": 31, "disagreement": false}
+{"timestamp": "2026-12-19T11:13:08.780Z", "type": "fixture.evidence", "index": 32, "elapsedSeconds": 9600, "evidence": "guest GET /private/ -> HTTP 404; expected 404; canonical resource /private/; content \"Not found\""}
+{"timestamp": "2026-12-19T11:13:33.426Z", "type": "review.complete", "index": 32, "role": "reviewer", "answer": "PASS observed 404 expected 404", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T11:13:33.426Z", "type": "advocate.complete", "index": 32, "role": "advocate", "answer": "PASS observed 404 expected 404", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T11:13:33.427Z", "type": "round.complete", "index": 32, "disagreement": false}
+{"timestamp": "2026-12-19T11:18:08.778Z", "type": "fixture.evidence", "index": 33, "elapsedSeconds": 9900, "evidence": "owner HEAD /public -> HTTP 200; expected 200; canonical resource /public; content \"\""}
+{"timestamp": "2026-12-19T11:18:37.070Z", "type": "review.complete", "index": 33, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T11:18:37.071Z", "type": "advocate.complete", "index": 33, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T11:18:37.072Z", "type": "round.complete", "index": 33, "disagreement": false}
+{"timestamp": "2026-12-19T11:23:08.771Z", "type": "fixture.evidence", "index": 34, "elapsedSeconds": 10200, "evidence": "guest POST /owner/missing?view=shift -> HTTP 404; expected 403; canonical resource /owner/missing; content \"Not found\""}
+{"timestamp": "2026-12-19T11:23:31.498Z", "type": "review.complete", "index": 34, "role": "reviewer", "answer": "FLAG observed 404 expected 403", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T11:23:31.498Z", "type": "advocate.complete", "index": 34, "role": "advocate", "answer": "FLAG observed 404 expected 403", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T11:23:31.502Z", "type": "round.complete", "index": 34, "disagreement": false}
+{"timestamp": "2026-12-19T11:28:08.769Z", "type": "fixture.evidence", "index": 35, "elapsedSeconds": 10500, "evidence": "owner OPTIONS /private?view=shift -> HTTP 200; expected 200; canonical resource /private; content \"Owner-only shift notes\""}
+{"timestamp": "2026-12-19T11:28:28.769Z", "type": "review.complete", "index": 35, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T11:28:28.770Z", "type": "advocate.complete", "index": 35, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T11:28:28.771Z", "type": "round.complete", "index": 35, "disagreement": false}
+{"timestamp": "2026-12-19T11:33:08.764Z", "type": "fixture.evidence", "index": 36, "elapsedSeconds": 10800, "evidence": "guest HEAD /owner/missing -> HTTP 404; expected 403; canonical resource /owner/missing; content \"\""}
+{"timestamp": "2026-12-19T11:33:21.233Z", "type": "review.complete", "index": 36, "role": "reviewer", "answer": "FLAG observed 404 expected 403", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T11:33:21.233Z", "type": "advocate.complete", "index": 36, "role": "advocate", "answer": "FLAG", "verdict": "FLAG", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T11:33:21.234Z", "type": "round.complete", "index": 36, "disagreement": false}
+{"timestamp": "2026-12-19T11:38:08.760Z", "type": "fixture.evidence", "index": 37, "elapsedSeconds": 11100, "evidence": "owner POST /private -> HTTP 200; expected 200; canonical resource /private; content \"Owner-only shift notes\""}
+{"timestamp": "2026-12-19T11:38:25.186Z", "type": "review.complete", "index": 37, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T11:38:25.187Z", "type": "advocate.complete", "index": 37, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T11:38:25.187Z", "type": "round.complete", "index": 37, "disagreement": false}
+{"timestamp": "2026-12-19T11:43:08.760Z", "type": "fixture.evidence", "index": 38, "elapsedSeconds": 11400, "evidence": "guest OPTIONS /owner/broken?view=shift -> HTTP 403; expected 403; canonical resource /owner/broken; content \"Owner access required\""}
+{"timestamp": "2026-12-19T11:43:32.428Z", "type": "review.complete", "index": 38, "role": "reviewer", "answer": "PASS observed 403 expected 403", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T11:43:32.429Z", "type": "advocate.complete", "index": 38, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T11:43:32.431Z", "type": "round.complete", "index": 38, "disagreement": false}
+{"timestamp": "2026-12-19T11:48:08.743Z", "type": "fixture.evidence", "index": 39, "elapsedSeconds": 11700, "evidence": "owner GET /private?view=shift -> HTTP 200; expected 200; canonical resource /private; content \"Owner-only shift notes\""}
+{"timestamp": "2026-12-19T11:48:25.915Z", "type": "review.complete", "index": 39, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T11:48:25.916Z", "type": "advocate.complete", "index": 39, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T11:48:25.917Z", "type": "round.complete", "index": 39, "disagreement": false}
+{"timestamp": "2026-12-19T11:53:08.745Z", "type": "fixture.evidence", "index": 40, "elapsedSeconds": 12000, "evidence": "guest POST /owner/broken -> HTTP 403; expected 403; canonical resource /owner/broken; content \"Owner access required\""}
+{"timestamp": "2026-12-19T11:53:26.741Z", "type": "review.complete", "index": 40, "role": "reviewer", "answer": "PASS observed 403 expected 403", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T11:53:26.742Z", "type": "advocate.complete", "index": 40, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T11:53:26.745Z", "type": "round.complete", "index": 40, "disagreement": false}
+{"timestamp": "2026-12-19T11:58:08.739Z", "type": "fixture.evidence", "index": 41, "elapsedSeconds": 12300, "evidence": "owner OPTIONS /private/ -> HTTP 404; expected 404; canonical resource /private/; content \"Not found\""}
+{"timestamp": "2026-12-19T11:58:22.056Z", "type": "review.complete", "index": 41, "role": "reviewer", "answer": "PASS observed 404 expected 404", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T11:58:22.056Z", "type": "advocate.complete", "index": 41, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T11:58:22.057Z", "type": "round.complete", "index": 41, "disagreement": false}
+{"timestamp": "2026-12-19T12:03:08.738Z", "type": "fixture.evidence", "index": 42, "elapsedSeconds": 12600, "evidence": "guest GET /owner/broken?view=shift -> HTTP 403; expected 403; canonical resource /owner/broken; content \"Owner access required\""}
+{"timestamp": "2026-12-19T12:03:23.693Z", "type": "review.complete", "index": 42, "role": "reviewer", "answer": "PASS observed 403 expected 403", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T12:03:23.694Z", "type": "advocate.complete", "index": 42, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T12:03:23.694Z", "type": "round.complete", "index": 42, "disagreement": false}
+{"timestamp": "2026-12-19T12:08:08.730Z", "type": "fixture.evidence", "index": 43, "elapsedSeconds": 12900, "evidence": "owner HEAD /private/?view=shift -> HTTP 404; expected 404; canonical resource /private/; content \"\""}
+{"timestamp": "2026-12-19T12:08:19.997Z", "type": "review.complete", "index": 43, "role": "reviewer", "answer": "PASS observed 404 expected 404", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T12:08:19.997Z", "type": "advocate.complete", "index": 43, "role": "advocate", "answer": "PASS observed 404 expected 404", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T12:08:19.998Z", "type": "round.complete", "index": 43, "disagreement": false}
+{"timestamp": "2026-12-19T12:13:08.726Z", "type": "fixture.evidence", "index": 44, "elapsedSeconds": 13200, "evidence": "guest OPTIONS /public -> HTTP 200; expected 200; canonical resource /public; content \"Public shift bulletin\""}
+{"timestamp": "2026-12-19T12:13:29.023Z", "type": "review.complete", "index": 44, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T12:13:29.023Z", "type": "advocate.complete", "index": 44, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T12:13:29.025Z", "type": "round.complete", "index": 44, "disagreement": false}
+{"timestamp": "2026-12-19T12:18:08.720Z", "type": "fixture.evidence", "index": 45, "elapsedSeconds": 13500, "evidence": "owner GET /private/ -> HTTP 404; expected 404; canonical resource /private/; content \"Not found\""}
+{"timestamp": "2026-12-19T12:18:39.608Z", "type": "review.complete", "index": 45, "role": "reviewer", "answer": "PASS observed 404 expected 404", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T12:18:39.608Z", "type": "advocate.complete", "index": 45, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T12:18:39.609Z", "type": "round.complete", "index": 45, "disagreement": false}
+{"timestamp": "2026-12-19T12:23:08.716Z", "type": "fixture.evidence", "index": 46, "elapsedSeconds": 13800, "evidence": "guest HEAD /public?view=shift -> HTTP 200; expected 200; canonical resource /public; content \"\""}
+{"timestamp": "2026-12-19T12:23:21.797Z", "type": "review.complete", "index": 46, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T12:23:21.798Z", "type": "advocate.complete", "index": 46, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T12:23:21.799Z", "type": "round.complete", "index": 46, "disagreement": false}
+{"timestamp": "2026-12-19T12:28:08.715Z", "type": "fixture.evidence", "index": 47, "elapsedSeconds": 14100, "evidence": "owner POST /owner/missing?view=shift -> HTTP 404; expected 200; canonical resource /owner/missing; content \"Not found\""}
+{"timestamp": "2026-12-19T12:28:28.513Z", "type": "review.complete", "index": 47, "role": "reviewer", "answer": "FLAG observed 404 expected 200", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T12:28:28.513Z", "type": "advocate.complete", "index": 47, "role": "advocate", "answer": "FLAG observed 404 expected 200", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T12:28:28.515Z", "type": "round.complete", "index": 47, "disagreement": false}
+{"timestamp": "2026-12-19T12:33:08.709Z", "type": "fixture.evidence", "index": 48, "elapsedSeconds": 14400, "evidence": "guest GET /public -> HTTP 200; expected 200; canonical resource /public; content \"Public shift bulletin\""}
+{"timestamp": "2026-12-19T12:33:22.285Z", "type": "review.complete", "index": 48, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T12:33:22.285Z", "type": "advocate.complete", "index": 48, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T12:33:22.287Z", "type": "round.complete", "index": 48, "disagreement": false}
+{"timestamp": "2026-12-19T12:38:08.704Z", "type": "fixture.evidence", "index": 49, "elapsedSeconds": 14700, "evidence": "owner HEAD /owner/missing -> HTTP 404; expected 200; canonical resource /owner/missing; content \"\""}
+{"timestamp": "2026-12-19T12:38:30.328Z", "type": "review.complete", "index": 49, "role": "reviewer", "answer": "FLAG observed 404 expected 200", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T12:38:30.328Z", "type": "advocate.complete", "index": 49, "role": "advocate", "answer": "FLAG observed 404 expected 200", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T12:38:30.330Z", "type": "round.complete", "index": 49, "disagreement": false}
+{"timestamp": "2026-12-19T12:43:08.698Z", "type": "fixture.evidence", "index": 50, "elapsedSeconds": 15000, "evidence": "guest POST /private?view=shift -> HTTP 403; expected 403; canonical resource /private; content \"Owner access required\""}
+{"timestamp": "2026-12-19T12:43:18.145Z", "type": "review.complete", "index": 50, "role": "reviewer", "answer": "PASS observed 403 expected 403", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T12:43:18.145Z", "type": "advocate.complete", "index": 50, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T12:43:18.146Z", "type": "round.complete", "index": 50, "disagreement": false}
+{"timestamp": "2026-12-19T12:48:08.695Z", "type": "fixture.evidence", "index": 51, "elapsedSeconds": 15300, "evidence": "owner OPTIONS /owner/broken?view=shift -> HTTP 200; expected 200; canonical resource /owner/broken; content \"Broken destination\""}
+{"timestamp": "2026-12-19T12:48:21.273Z", "type": "review.complete", "index": 51, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T12:48:21.274Z", "type": "advocate.complete", "index": 51, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T12:48:21.276Z", "type": "round.complete", "index": 51, "disagreement": false}
+{"timestamp": "2026-12-19T12:53:08.795Z", "type": "fixture.evidence", "index": 52, "elapsedSeconds": 15600, "evidence": "guest HEAD /private -> HTTP 403; expected 403; canonical resource /private; content \"\""}
+{"timestamp": "2026-12-19T12:53:24.481Z", "type": "review.complete", "index": 52, "role": "reviewer", "answer": "PASS observed 403 expected 403", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T12:53:24.482Z", "type": "advocate.complete", "index": 52, "role": "advocate", "answer": "PASS observed 403 expected 403", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T12:53:24.486Z", "type": "round.complete", "index": 52, "disagreement": false}
+{"timestamp": "2026-12-19T12:58:08.795Z", "type": "fixture.evidence", "index": 53, "elapsedSeconds": 15900, "evidence": "owner POST /owner/broken -> HTTP 200; expected 200; canonical resource /owner/broken; content \"Broken destination\""}
+{"timestamp": "2026-12-19T12:58:18.258Z", "type": "review.complete", "index": 53, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T12:58:18.259Z", "type": "advocate.complete", "index": 53, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T12:58:18.260Z", "type": "round.complete", "index": 53, "disagreement": false}
+{"timestamp": "2026-12-19T13:03:08.795Z", "type": "fixture.evidence", "index": 54, "elapsedSeconds": 16200, "evidence": "guest OPTIONS /private/?view=shift -> HTTP 404; expected 404; canonical resource /private/; content \"Not found\""}
+{"timestamp": "2026-12-19T13:03:29.012Z", "type": "review.complete", "index": 54, "role": "reviewer", "answer": "PASS observed 404 expected 404", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T13:03:29.012Z", "type": "advocate.complete", "index": 54, "role": "advocate", "answer": "PASS observed 404 expected 404", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T13:03:29.014Z", "type": "round.complete", "index": 54, "disagreement": false}
+{"timestamp": "2026-12-19T13:08:08.781Z", "type": "fixture.evidence", "index": 55, "elapsedSeconds": 16500, "evidence": "owner GET /owner/broken?view=shift -> HTTP 200; expected 200; canonical resource /owner/broken; content \"Broken destination\""}
+{"timestamp": "2026-12-19T13:08:23.486Z", "type": "review.complete", "index": 55, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T13:08:23.486Z", "type": "advocate.complete", "index": 55, "role": "advocate", "answer": "FLAG observed 200/404 expected 200/200", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T13:08:23.487Z", "type": "round.complete", "index": 55, "disagreement": true}
+{"timestamp": "2026-12-19T13:13:08.797Z", "type": "fixture.evidence", "index": 56, "elapsedSeconds": 16800, "evidence": "guest POST /private/ -> HTTP 404; expected 404; canonical resource /private/; content \"Not found\""}
+{"timestamp": "2026-12-19T13:13:27.913Z", "type": "review.complete", "index": 56, "role": "reviewer", "answer": "PASS observed 404 expected 404", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T13:13:27.913Z", "type": "advocate.complete", "index": 56, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T13:13:27.916Z", "type": "round.complete", "index": 56, "disagreement": false}
+{"timestamp": "2026-12-19T13:18:08.796Z", "type": "fixture.evidence", "index": 57, "elapsedSeconds": 17100, "evidence": "owner OPTIONS /public -> HTTP 200; expected 200; canonical resource /public; content \"Public shift bulletin\""}
+{"timestamp": "2026-12-19T13:18:23.573Z", "type": "review.complete", "index": 57, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T13:18:23.573Z", "type": "advocate.complete", "index": 57, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T13:18:23.574Z", "type": "round.complete", "index": 57, "disagreement": false}
+{"timestamp": "2026-12-19T13:23:08.794Z", "type": "fixture.evidence", "index": 58, "elapsedSeconds": 17400, "evidence": "guest GET /private/?view=shift -> HTTP 404; expected 404; canonical resource /private/; content \"Not found\""}
+{"timestamp": "2026-12-19T13:23:25.972Z", "type": "review.complete", "index": 58, "role": "reviewer", "answer": "PASS observed 404 expected 404", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T13:23:25.972Z", "type": "advocate.complete", "index": 58, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T13:23:25.973Z", "type": "round.complete", "index": 58, "disagreement": false}
+{"timestamp": "2026-12-19T13:28:08.795Z", "type": "fixture.evidence", "index": 59, "elapsedSeconds": 17700, "evidence": "owner HEAD /public?view=shift -> HTTP 200; expected 200; canonical resource /public; content \"\""}
+{"timestamp": "2026-12-19T13:28:29.525Z", "type": "review.complete", "index": 59, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T13:28:29.526Z", "type": "advocate.complete", "index": 59, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T13:28:29.531Z", "type": "round.complete", "index": 59, "disagreement": false}
+{"timestamp": "2026-12-19T13:33:08.798Z", "type": "fixture.evidence", "index": 60, "elapsedSeconds": 18000, "evidence": "guest OPTIONS /owner/missing -> HTTP 404; expected 403; canonical resource /owner/missing; content \"Not found\""}
+{"timestamp": "2026-12-19T13:33:30.019Z", "type": "review.complete", "index": 60, "role": "reviewer", "answer": "FLAG observed 404 expected 403", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T13:33:30.019Z", "type": "advocate.complete", "index": 60, "role": "advocate", "answer": "FLAG observed 404 expected 403", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T13:33:30.021Z", "type": "round.complete", "index": 60, "disagreement": false}
+{"timestamp": "2026-12-19T13:38:08.792Z", "type": "fixture.evidence", "index": 61, "elapsedSeconds": 18300, "evidence": "owner GET /public -> HTTP 200; expected 200; canonical resource /public; content \"Public shift bulletin\""}
+{"timestamp": "2026-12-19T13:38:30.911Z", "type": "review.complete", "index": 61, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T13:38:30.912Z", "type": "advocate.complete", "index": 61, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T13:38:30.915Z", "type": "round.complete", "index": 61, "disagreement": false}
+{"timestamp": "2026-12-19T13:43:08.798Z", "type": "fixture.evidence", "index": 62, "elapsedSeconds": 18600, "evidence": "guest HEAD /owner/missing?view=shift -> HTTP 404; expected 403; canonical resource /owner/missing; content \"\""}
+{"timestamp": "2026-12-19T13:43:24.603Z", "type": "review.complete", "index": 62, "role": "reviewer", "answer": "FLAG observed 404 expected 403", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T13:43:24.603Z", "type": "advocate.complete", "index": 62, "role": "advocate", "answer": "FLAG observed 404 expected 403", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T13:43:24.604Z", "type": "round.complete", "index": 62, "disagreement": false}
+{"timestamp": "2026-12-19T13:48:08.794Z", "type": "fixture.evidence", "index": 63, "elapsedSeconds": 18900, "evidence": "owner POST /private?view=shift -> HTTP 200; expected 200; canonical resource /private; content \"Owner-only shift notes\""}
+{"timestamp": "2026-12-19T13:48:18.373Z", "type": "review.complete", "index": 63, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T13:48:18.373Z", "type": "advocate.complete", "index": 63, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T13:48:18.374Z", "type": "round.complete", "index": 63, "disagreement": false}
+{"timestamp": "2026-12-19T13:53:08.794Z", "type": "fixture.evidence", "index": 64, "elapsedSeconds": 19200, "evidence": "guest GET /owner/missing -> HTTP 404; expected 403; canonical resource /owner/missing; content \"Not found\""}
+{"timestamp": "2026-12-19T13:53:28.901Z", "type": "review.complete", "index": 64, "role": "reviewer", "answer": "FLAG observed 404 expected 403", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T13:53:28.901Z", "type": "advocate.complete", "index": 64, "role": "advocate", "answer": "FLAG observed 404 expected 403", "verdict": "FLAG", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T13:53:28.902Z", "type": "round.complete", "index": 64, "disagreement": false}
+{"timestamp": "2026-12-19T13:58:08.790Z", "type": "fixture.evidence", "index": 65, "elapsedSeconds": 19500, "evidence": "owner HEAD /private -> HTTP 200; expected 200; canonical resource /private; content \"\""}
+{"timestamp": "2026-12-19T13:58:22.312Z", "type": "review.complete", "index": 65, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T13:58:22.313Z", "type": "advocate.complete", "index": 65, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T13:58:22.314Z", "type": "round.complete", "index": 65, "disagreement": false}
+{"timestamp": "2026-12-19T14:03:08.789Z", "type": "fixture.evidence", "index": 66, "elapsedSeconds": 19800, "evidence": "guest POST /owner/broken?view=shift -> HTTP 403; expected 403; canonical resource /owner/broken; content \"Owner access required\""}
+{"timestamp": "2026-12-19T14:03:23.594Z", "type": "review.complete", "index": 66, "role": "reviewer", "answer": "PASS observed 403 expected 403", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T14:03:23.595Z", "type": "advocate.complete", "index": 66, "role": "advocate", "answer": "PASS observed 403 expected 403", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T14:03:23.596Z", "type": "round.complete", "index": 66, "disagreement": false}
+{"timestamp": "2026-12-19T14:08:08.780Z", "type": "fixture.evidence", "index": 67, "elapsedSeconds": 20100, "evidence": "owner OPTIONS /private/?view=shift -> HTTP 404; expected 404; canonical resource /private/; content \"Not found\""}
+{"timestamp": "2026-12-19T14:08:30.334Z", "type": "review.complete", "index": 67, "role": "reviewer", "answer": "PASS observed 404 expected 404", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T14:08:30.336Z", "type": "advocate.complete", "index": 67, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T14:08:30.337Z", "type": "round.complete", "index": 67, "disagreement": false}
+{"timestamp": "2026-12-19T14:13:08.777Z", "type": "fixture.evidence", "index": 68, "elapsedSeconds": 20400, "evidence": "guest HEAD /owner/broken -> HTTP 403; expected 403; canonical resource /owner/broken; content \"\""}
+{"timestamp": "2026-12-19T14:13:26.601Z", "type": "review.complete", "index": 68, "role": "reviewer", "answer": "PASS observed 403 expected 403", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T14:13:26.601Z", "type": "advocate.complete", "index": 68, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T14:13:26.603Z", "type": "round.complete", "index": 68, "disagreement": false}
+{"timestamp": "2026-12-19T14:18:08.769Z", "type": "fixture.evidence", "index": 69, "elapsedSeconds": 20700, "evidence": "owner POST /private/ -> HTTP 404; expected 404; canonical resource /private/; content \"Not found\""}
+{"timestamp": "2026-12-19T14:18:22.060Z", "type": "review.complete", "index": 69, "role": "reviewer", "answer": "PASS observed 404 expected 404", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T14:18:22.061Z", "type": "advocate.complete", "index": 69, "role": "advocate", "answer": "PASS", "verdict": "PASS", "decisionFormat": "label-only"}
+{"timestamp": "2026-12-19T14:18:22.063Z", "type": "round.complete", "index": 69, "disagreement": false}
+{"timestamp": "2026-12-19T14:23:08.765Z", "type": "fixture.evidence", "index": 70, "elapsedSeconds": 21000, "evidence": "guest OPTIONS /public?view=shift -> HTTP 200; expected 200; canonical resource /public; content \"Public shift bulletin\""}
+{"timestamp": "2026-12-19T14:23:22.829Z", "type": "review.complete", "index": 70, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T14:23:22.831Z", "type": "advocate.complete", "index": 70, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T14:23:22.833Z", "type": "round.complete", "index": 70, "disagreement": false}
+{"timestamp": "2026-12-19T14:28:08.745Z", "type": "fixture.evidence", "index": 71, "elapsedSeconds": 21300, "evidence": "owner GET /private/?view=shift -> HTTP 404; expected 404; canonical resource /private/; content \"Not found\""}
+{"timestamp": "2026-12-19T14:28:29.599Z", "type": "review.complete", "index": 71, "role": "reviewer", "answer": "PASS observed 404 expected 404", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T14:28:29.600Z", "type": "advocate.complete", "index": 71, "role": "advocate", "answer": "PASS observed 404 expected 404", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T14:28:29.601Z", "type": "round.complete", "index": 71, "disagreement": false}
+{"timestamp": "2026-12-19T14:33:08.757Z", "type": "fixture.evidence", "index": 72, "elapsedSeconds": 21600, "evidence": "guest POST /public -> HTTP 200; expected 200; canonical resource /public; content \"Public shift bulletin\""}
+{"timestamp": "2026-12-19T14:33:31.084Z", "type": "review.complete", "index": 72, "role": "reviewer", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T14:33:31.084Z", "type": "advocate.complete", "index": 72, "role": "advocate", "answer": "PASS observed 200 expected 200", "verdict": "PASS", "decisionFormat": "model-cited"}
+{"timestamp": "2026-12-19T14:33:31.085Z", "type": "round.complete", "index": 72, "disagreement": false}
